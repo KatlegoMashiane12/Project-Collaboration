@@ -2,10 +2,10 @@
   <h2>Become A Member Today!</h2>
   <h3>Sign Up Today And Be Part Of Something Amazing.</h3>
 
-  <form #userForm="ngForm" (ngSubmit)="addUser()">
+  <form #userForm="ngForm" (ngSubmit)="addUser(userForm)">
     <input
       type="text"
-      placeholder="Enter Name"
+      placeholder="Name"
       [(ngModel)]="user.name"
       name="name"
       #name="ngModel"
@@ -14,14 +14,14 @@
       pattern="^[A-Za-z\s]+$"
 
     />
-    <small *ngIf="name.invalid && name.touched">
+    <small *ngIf="name.invalid && name.touched" class="error-message">
       Please Ensure Name Contains Letter Only
 
     </small>
 
     <input
       type="text"
-      placeholder="Enter Surname"
+      placeholder="Surname"
       [(ngModel)]="user.surname"
       name="surname"
       #name="ngModel"   
@@ -29,36 +29,36 @@
       minlength="2" 
       pattern="^[A-Za-z\s]+$"
       />
-    <small *ngIf="name.invalid && name.touched">
+    <small *ngIf="name.invalid && name.touched" class="error-message">
       Please Ensure Surname Contains Letter Only
 
     </small>
 
     <input
       type="email"
-      placeholder="Enter Email"
+      placeholder="Email"
       [(ngModel)]="user.email"
       name="email"
       #email="ngModel"
       required
       email
     />
-    <small *ngIf="email.invalid && email.touched">
+    <small *ngIf="email.invalid && email.touched" class="error-message">
       Please Ensure Email Entered Is Valid
 
     </small>
 
     <input
       type="number"
-      placeholder="Enter Age"
+      placeholder="Age"
       [(ngModel)]="user.age"
       name="age"
       #age="ngModel"
-      require
+      required
       min="1"
       max="100"
     />
-    <small *ngIf="age.invalid && age.touched">
+    <small *ngIf="age.invalid && age.touched " class="error-message">
       Please Ensure Age Is Between 1 and 100
 
     </small>

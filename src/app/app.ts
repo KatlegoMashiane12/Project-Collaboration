@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { NgForm } from '@angular/forms';
 
 @Component({
   selector: 'app-root',
@@ -9,6 +10,7 @@ import { CommonModule } from '@angular/common';
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
+
 export class AppComponent {
 
   user = {
@@ -20,7 +22,7 @@ export class AppComponent {
 
   users: any[] = [];
 
-  addUser() {
+  addUser(form: NgForm) {
     this.users.push({ ...this.user });
 
     this.user = {
@@ -29,5 +31,7 @@ export class AppComponent {
       email: '',
       age: null
     };
+
+    form.resetForm();
   }
 }

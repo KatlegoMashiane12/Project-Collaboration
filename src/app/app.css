@@ -27,3 +27,7 @@ th, td {
   border: 1px solid #ccc;
   padding: 10px;
 }
+.error-message{
+  font-size: 15px;
+  color:crimson;
+}
