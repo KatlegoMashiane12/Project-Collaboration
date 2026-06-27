@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "name": "Katlego",
+      "surname": "Mashiane",
+      "email": "Katlego.timothy.9@gmail.com",
+      "age": 25,
+      "id": "6q2MJpZK0o0"
+    },
+    {
+      "name": "Tsoseletso",
+      "surname": "Mashiane",
+      "email": "Tsoseletso.Mashiane@gmail.com",
+      "age": 19,
+      "id": "jOyf0MfXVTU"
+    },
+    {
+      "name": "",
+      "surname": "",
+      "email": "",
+      "age": null,
+      "id": "N0LxOwoCU1M"
+    },
+    {
+      "name": "Katlego",
+      "surname": "Mashiane",
+      "email": "katlego.timothy.9@gmail.com",
+      "age": 25,
+      "id": "Cmd91ZAYy2Q"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
